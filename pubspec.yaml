@@ -1,0 +1,13 @@
+name: token_pack
+description: Provider-based JSON compact representation library with TOON/ISON subsets in Dart
+version: 0.1.0
+repository: https://github.com/djbird2046/token_pack
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
